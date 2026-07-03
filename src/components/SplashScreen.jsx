@@ -1,0 +1,13 @@
+export default function SplashScreen() {
+  return (
+    <div className="flex min-h-svh flex-col items-center justify-center gap-4 bg-slate-100 px-4 dark:bg-slate-950">
+      <p className="text-2xl font-bold text-slate-900 dark:text-white">
+        We meet here again <span aria-hidden="true">😂</span>
+      </p>
+      <svg className="h-6 w-6 animate-spin text-indigo-500" viewBox="0 0 24 24" fill="none">
+        <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
+        <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 0 1 8-8v4a4 4 0 0 0-4 4H4Z" />
+      </svg>
+    </div>
+  )
+}
