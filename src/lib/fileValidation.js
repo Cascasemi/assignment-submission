@@ -1,9 +1,12 @@
-export const ACCEPTED_EXTENSIONS = ['.doc', '.docx', '.pdf']
+export const ACCEPTED_EXTENSIONS = ['.doc', '.docx', '.pdf', '.zip']
 
 export const ACCEPTED_MIME_TYPES = [
   'application/pdf',
   'application/msword',
   'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+  'application/zip',
+  'application/x-zip-compressed',
+  'application/x-zip',
 ]
 
 export const MAX_FILE_SIZE_BYTES = 5 * 1024 * 1024
@@ -16,7 +19,7 @@ export function validateFile(file) {
   const hasAcceptedType = !file.type || ACCEPTED_MIME_TYPES.includes(file.type)
 
   if (!hasAcceptedExtension || !hasAcceptedType) {
-    return 'Only .doc, .docx, and .pdf files are allowed.'
+    return 'Only .doc, .docx, .pdf, and .zip files are allowed.'
   }
   if (file.size > MAX_FILE_SIZE_BYTES) {
     return 'File is too large. Maximum size is 5MB.'

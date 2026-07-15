@@ -5,7 +5,7 @@ backend server — it talks directly to Airtable from the browser for both
 data storage and file uploads.
 
 The submission form **is** the landing page. Students fill it out, pick an
-assignment that's still open, attach a `.doc`, `.docx`, or `.pdf` file, and
+assignment that's still open, attach a `.doc`, `.docx`, `.pdf`, or `.zip` file, and
 submit. Assignments and their deadlines are managed entirely inside Airtable
 — there's no admin panel in the app.
 

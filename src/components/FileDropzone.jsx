@@ -44,7 +44,7 @@ export default function FileDropzone({ file, onFileSelect, error, disabled }) {
         <input
           ref={inputRef}
           type="file"
-          accept=".doc,.docx,.pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/pdf"
+          accept=".doc,.docx,.pdf,.zip,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/pdf,application/zip,application/x-zip-compressed"
           onChange={handleChange}
           disabled={disabled}
           className="hidden"
@@ -63,7 +63,7 @@ export default function FileDropzone({ file, onFileSelect, error, disabled }) {
               <path strokeLinecap="round" strokeLinejoin="round" d="M12 16.5V9m0 0-3 3m3-3 3 3M6.75 19.5a4.5 4.5 0 0 1-1.41-8.775 5.25 5.25 0 0 1 10.233-2.33 3.75 3.75 0 0 1 4.157 3.712 4.5 4.5 0 0 1-1.16 8.878 4.44 4.44 0 0 1-.44.015H6.75Z" />
             </svg>
             <p className="text-sm font-medium text-slate-700 dark:text-slate-200">Tap to upload or drag and drop</p>
-            <p className="text-xs text-slate-500 dark:text-slate-400">.doc, .docx, or .pdf &middot; max 5MB</p>
+            <p className="text-xs text-slate-500 dark:text-slate-400">.doc, .docx, .pdf, or .zip &middot; max 5MB</p>
           </div>
         )}
       </button>
